@@ -1,5 +1,9 @@
 # Electro Panzer
 
+<p align="center">
+  <img src="public/assets/logo/logo.png" alt="Logo de Electro Panzer con mascota pastor alemán" width="360">
+</p>
+
 Landing page para **Electro Panzer**, un servicio eléctrico orientado al mercado chileno. El sitio utiliza una identidad visual en negro, dorado y gris metálico, inspirada en la fuerza, lealtad y protección de su mascota: un pastor alemán.
 
 ## Características
